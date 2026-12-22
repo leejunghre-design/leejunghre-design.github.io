@@ -59,6 +59,8 @@ section .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp
 section img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
 .flip img{order:2}
 figure{margin:0}
+h1 span{display:block}
+@media(max-width:380px){h1{font-size:clamp(27px,9vw,34px)}}
 .badge{display:flex;align-items:center;gap:8px;min-height:44px;margin-bottom:10px;font-weight:700;color:var(--navy)}
 .badge svg{flex:none;width:26px;height:26px;fill:none;stroke:#0878a4;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .cert{background:var(--sky);color:var(--navy);padding-bottom:0}
@@ -174,7 +176,7 @@ dt{flex:none}dd{margin:0;color:var(--ink)}
 <div class="hero"><div class="in">
  <div>
   <p class="slogan">작은 기술 큰 변화</p>
-  <h1>우리 회사에 맞는 입찰&nbsp;정보를 찾아드립니다</h1>
+  <h1><span>입찰을 분석하는 기술,</span> <span>낙찰을 설계하는 전략.</span></h1>
   <p class="lead">공공조달 데이터와 전문성으로 기업의 내일을 함께 만들어갑니다.</p>
   <p class="sub">참가 자격과 적격심사 배점을 미리 확인해, 적합한 공고와 입찰가격 분석을 전해드립니다.</p>
   <a class="badge" href="#certificate"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 22l5-3 5 3-1.500-8M9.500 9l1.800 1.800L14.500 7.500"/></svg>국가기술자격 공공조달관리사 보유</a>
